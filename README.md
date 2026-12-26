@@ -43,6 +43,24 @@ Built with a focus on modern web development, user experience, and clean interfa
 | Settings | Playback, appearance, and notification preferences |
 | Modern UI | Premium dark theme with purple gradients and animations |
 
+
+## Application Preview
+
+### Home Dashboard
+
+<img src="./dashboard.webp" alt="EchoFlow Dashboard" width="100%" />
+
+### Artist Discovery & Music Player
+
+<img src="./Artist.webp" alt="EchoFlow Artists and Music Player" width="100%" />
+
+### User Authentication
+
+<img src="./Login.webp" alt="EchoFlow Authentication" width="100%" />
+
+---
+
+
 ## Technology Stack
 
 | Technology | Purpose |
