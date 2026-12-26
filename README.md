@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# ECHOFLOW
+<img src="./echo.png" alt="EchoFlow" width="100%" />
 
 ### Feel Every Beat.
 
